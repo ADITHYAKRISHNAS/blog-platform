@@ -10,6 +10,7 @@ urlpatterns = [
     path('api/', include('comments.urls')),
     path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
+    path('api/', include('accounts.urls')),
 ]
 
 if settings.DEBUG:
