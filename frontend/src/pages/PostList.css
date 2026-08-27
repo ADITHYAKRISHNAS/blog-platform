@@ -1,0 +1,22 @@
+.editor-toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+.editor-toolbar button {
+  font-size: 11px;
+  padding: 8px 10px;
+}
+
+.editor-content {
+  border: var(--border);
+  background: var(--color-panel);
+  padding: 12px;
+  min-height: 200px;
+  font-family: var(--font-mono);
+  font-size: 18px;
+}
+
+.editor-content .ProseMirror {
+  outline: none;
+}

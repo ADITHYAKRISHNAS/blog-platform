@@ -1,0 +1,54 @@
+.post-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border: var(--border);
+  margin: 16px 0;
+}
+
+.post-content {
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.post-meta {
+  color: var(--color-text-muted);
+  margin: 4px 0 16px;
+}
+
+.comments-section {
+  margin-top: 40px;
+  border-top: var(--border);
+  padding-top: 24px;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.comment-form textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.comment-status {
+  color: var(--color-accent);
+  font-size: 16px;
+}
+
+.comment {
+  background: var(--color-panel);
+  border: var(--border);
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.comment-user {
+  color: var(--color-primary);
+  font-family: var(--font-pixel);
+  font-size: 11px;
+}

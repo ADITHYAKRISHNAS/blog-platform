@@ -1,0 +1,33 @@
+.editor-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.file-label {
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Override Quill's default light theme to fit the retro palette */
+.ql-toolbar.ql-snow {
+  background: var(--color-panel);
+  border: var(--border) !important;
+  border-bottom: none !important;
+}
+
+.ql-container.ql-snow {
+  border: var(--border) !important;
+  background: var(--color-panel);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: 18px;
+  min-height: 200px;
+}
+
+.ql-snow .ql-stroke { stroke: var(--color-text); }
+.ql-snow .ql-fill { fill: var(--color-text); }
+.ql-snow .ql-picker { color: var(--color-text); }

@@ -1,0 +1,19 @@
+.auth-page {
+  max-width: 360px;
+  margin: 40px auto;
+}
+
+.auth-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-page button {
+  margin-top: 8px;
+}
+
+.auth-switch {
+  margin-top: 20px;
+  font-size: 16px;
+}
